@@ -8,6 +8,8 @@ Offline Gantt chart, Kanban, WBS & project XML planner. Free, no ads.<br>
 
 <p align="center">
 <a href="#download">Download</a> ·
+<a href="docs/guides/README.md">Guides</a> ·
+<a href="docs/faq.md">FAQ</a> ·
 <a href="#privacy">Privacy</a> ·
 <a href="https://www.deskito.app/en/flow">Website</a> ·
 <a href="https://github.com/deskitoapp">More Deskito apps</a>
@@ -64,6 +66,17 @@ Yes. Choose 1 of 3 starter presets (Essential, Planning, Full) or toggle any of 
 - Open, portable formats: Save and export anytime to project XML (.xml), native .flow.json, CSV spreadsheets, .ics calendars, or standalone printable HTML reports.
 
 Plan clearly, keep your files open, and keep everything on your device with Deskito Flow.
+
+## Guides
+
+- [Free Gantt chart maker without sign-up: plan a project in two minutes](docs/guides/en/free-gantt-chart-maker-without-sign-up-plan.md)
+- [How to open and edit a project XML file for free in your browser](docs/guides/en/open-edit-project-xml-file-for-free-in.md)
+- [How to switch one local project between Gantt, Kanban board, Calendar and Today view](docs/guides/en/switch-one-local-project-between-gantt-kanban-board.md)
+- [How to track project hours, budget and baseline comparison cleanly without complex sheets](docs/guides/en/track-project-hours-budget-baseline-comparison-cleanly-without.md)
+
+All guides and languages: [docs/guides](docs/guides/README.md) · [FAQ](docs/faq.md)
+
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
 
 ## Privacy
 
