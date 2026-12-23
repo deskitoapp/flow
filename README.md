@@ -1,71 +1,116 @@
-<p align="center"><img src="assets/icon.png" width="96" alt="Deskito Flow icon"></p>
+<p align="center"><img src="assets/icon.png" width="112" alt="Deskito Flow icon"></p>
 
 <h1 align="center">Deskito Flow</h1>
 
-<p align="center"><strong>Plan a real project with Gantt and deadlines without a steep course.</strong><br>
-Offline Gantt chart, Kanban, WBS & project XML planner. Free, no ads.<br>
+<p align="center"><strong>An offline project planner with Gantt, WBS and Kanban that opens and saves project XML files.</strong><br>
 <em>Relax, we've got this.</em></p>
 
 <p align="center">
-<a href="#download">Download</a> ·
-<a href="docs/guides/README.md">Guides</a> ·
-<a href="docs/faq.md">FAQ</a> ·
-<a href="#privacy">Privacy</a> ·
-<a href="https://www.deskito.app/en/flow">Website</a> ·
-<a href="https://github.com/deskitoapp">More Deskito apps</a>
+<a href="https://github.com/deskitoapp/flow/releases/latest"><img alt="Latest Windows release" src="https://img.shields.io/github/v/release/deskitoapp/flow?label=windows&color=F26B3A"></a>
+<img alt="Android and Windows" src="https://img.shields.io/badge/platforms-Android%20%7C%20Windows-444">
+<img alt="Works offline" src="https://img.shields.io/badge/works-offline-2e7d32">
+<img alt="No account" src="https://img.shields.io/badge/account-not%20needed-2e7d32">
+<img alt="Free for personal use" src="https://img.shields.io/badge/personal%20use-free-1565c0">
 </p>
-
-<p align="center"><img src="assets/feature-graphic-1024x500.png" width="720" alt="Deskito Flow"></p>
 
 <p align="center">
-<img src="assets/01-home.png" width="200" alt="Deskito Flow screenshot">
-<img src="assets/02-gantt.png" width="200" alt="Deskito Flow screenshot">
-<img src="assets/03-kanban.png" width="200" alt="Deskito Flow screenshot">
-<img src="assets/04-flags.png" width="200" alt="Deskito Flow screenshot">
+<a href="#download"><b>Download</b></a> ·
+<a href="#features">Features</a> ·
+<a href="docs/guides/README.md">Guides</a> ·
+<a href="docs/faq.md">FAQ</a> ·
+<a href="docs/privacy-and-permissions.md">Privacy</a> ·
+<a href="https://www.deskito.app/en/flow">Website</a>
 </p>
+
+<p align="center"><img src="assets/feature-graphic-1024x500.png" width="760" alt="Deskito Flow"></p>
+
+Deskito Flow plans projects on your phone or PC without an account or a subscription. One plan updates six views (Gantt, WBS, Kanban, Today, Calendar and Overview), and project XML (MSPDI) files are read and written non-destructively, so they stay compatible with desktop planning tools. Start simple and switch on scheduling, resources, baselines and earned value only when you need them.
+
+## At a glance
+
+| Topic | Details |
+| :--- | :--- |
+| **Platforms** | Android (Google Play) · Windows 10/11 x64 (portable ZIP) |
+| **Account** | Not needed. No sign-up, no ads, no tracking, no analytics. |
+| **Network** | None. The Android app has no internet permission. |
+| **Your data** | On the device, in open formats (project XML, `.flow.json`, CSV, ICS, HTML). |
+| **Languages** | English and Italian |
+| **Price** | Free for personal and educational use |
+
+## Who it's for
+
+- Project managers who receive project XML files and need to read or update them anywhere
+- Contractors and trades planning jobs and renovations
+- Software and office teams that want a light Gantt and Kanban
+- Students learning critical path and earned value
 
 ## Download
 
-| Platform | How |
+| Platform | Get it |
 | :--- | :--- |
-| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoFlow) |
-| **Windows 10/11 (x64)** | [Download the portable ZIP](https://github.com/deskitoapp/flow/releases/latest/download/DeskitoFlow-windows-x64-portable.zip) — unzip anywhere and run `DeskitoFlow.Mobile.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/flow/releases) |
+| **Windows 10/11 (x64)** | [**Portable ZIP**](https://github.com/deskitoapp/flow/releases/latest/download/DeskitoFlow-windows-x64-portable.zip) — unzip anywhere and run `DeskitoFlow.Mobile.exe`. No installer, no administrator rights. |
+| **winget** | `winget install Deskito.Flow` — available once the package is approved in the winget catalog. |
+| **Android** | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoFlow) |
 
-Updating on Windows: download the new ZIP and replace the folder. Your data lives in your user profile, not in the app folder. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
+All versions, release notes and `SHA256SUMS`: [Releases](https://github.com/deskitoapp/flow/releases). **Updating:** run the new installer over the old one, or replace the portable folder; your data lives in your user profile and is kept. **First launch:** the Windows build is not code-signed yet, so Windows may show an "unknown publisher" warning; compare the file's SHA-256 with `SHA256SUMS` on the release page.
 
-## What it does
+<p align="center">
+<img src="assets/01-home.png" width="190" alt="Deskito Flow on Android: home">
+<img src="assets/02-gantt.png" width="190" alt="Deskito Flow on Android: gantt">
+<img src="assets/03-kanban.png" width="190" alt="Deskito Flow on Android: kanban">
+<img src="assets/04-flags.png" width="190" alt="Deskito Flow on Android: flags">
+</p>
 
-Deskito Flow is a free, offline project planner and Gantt chart app (part of the Deskito suite). Open, plan, and export timelines, budgets, and standard project XML (.xml MSPDI) files right on your phone — with zero accounts, zero ads, and zero internet permission.
+<a id="features"></a>
 
-**WHAT IS DESKITO FLOW?**
-Deskito Flow replaces bloated spreadsheets and subscription project tools with one clean, local workspace. Whether you are organizing a client job, a software sprint, a home renovation, or an event, you can start in two minutes from a starter template and keep every file on your device.
+## Features
 
-**CAN IT OPEN AND SAVE PROJECT XML (.XML) FILES?**
-Yes. Deskito Flow reads and writes standard project XML (.xml MSPDI) non-destructively, so files stay compatible with desktop planning suites, ProjectLibre, and GanttProject. If you hide advanced fields like costs or resources in the UI, Deskito Flow preserves all original XML data intact when saving.
+### Six views of one plan
 
-**WHAT PROJECT VIEWS ARE INCLUDED?**
-One shared project plan updates across 6 synchronized views:
-- Gantt Timeline: Drag bars and durations, zoom by day/week/month, link dependencies, and spot the Critical Path (CPM).
-- WBS List: Clean collapsible phases, sub-tasks, and milestones without 40-column spreadsheet clutter.
-- Kanban Board: Move cards across To Do, In Progress, and Done synced live with your timeline dates.
-- Today View: Focus only on overdue items, today's tasks, and the next 7 days.
-- Monthly Calendar: Check deadlines, key milestones, and non-working holidays on a clean grid.
-- Executive Overview: One-page summary of phases, milestones, team workload, and progress.
+- Gantt: drag bars, zoom by day, week or month, link dependencies, see the critical path.
+- WBS list with phases, sub-tasks and milestones.
+- Kanban board synced with the timeline dates.
+- Today, monthly Calendar and a one-page executive Overview.
 
-**IS IT SIMPLE FOR BEGINNERS AND POWERFUL FOR PROS?**
-Yes. Choose 1 of 3 starter presets (Essential, Planning, Full) or toggle any of the 20 modular switches individually:
-- Scheduling engine: Auto-schedule FS, SS, FF, and SF dependencies with lag/lead, cycle detection, and 8 task constraint types (ASAP, ALAP, MSO, MFO, SNET, SNLT, FNET, FNLT).
-- Working calendars: Custom working days and holidays that automatically skip weekends.
-- People & budgets: Assign team members, detect overlapping workload, auto-level resources, and track hours and costs.
-- Advanced tracking: Capture up to 11 Baselines (0..10), highlight Critical Path tasks, and review Earned Value (EVM) metrics.
-- Fast input: Paste bulleted text lists to auto-create tasks, use starter templates across trades, digital, office, and home, plus full Undo/Redo.
+### Simple first, powerful when needed
 
-**HOW DOES DESKITO FLOW PROTECT YOUR PRIVACY?**
-- 100% offline: The Android Release app asks for no Internet permission.
-- Zero accounts, zero cloud lock-in, zero ads, zero trackers.
-- Open, portable formats: Save and export anytime to project XML (.xml), native .flow.json, CSV spreadsheets, .ics calendars, or standalone printable HTML reports.
+- 3 presets (Essential, Planning, Full) or 20 individual switches.
+- Scheduling with FS, SS, FF and SF links, lag and lead, cycle detection and 8 constraint types (ASAP, ALAP, MSO, MFO, SNET, SNLT, FNET, FNLT).
+- Working calendars with holidays.
+- People and budgets: assignments, overload detection, resource levelling, hours and costs.
+- Up to 11 baselines (0–10), critical path and earned value (EVM).
+- Paste a bulleted list to create tasks; starter templates; undo and redo.
 
-Plan clearly, keep your files open, and keep everything on your device with Deskito Flow.
+### Open files
+
+- Project XML (MSPDI) read and written non-destructively: fields hidden in the interface are preserved.
+- Native `.flow.json`, CSV, `.ics` calendars and printable HTML reports.
+
+## How your data moves
+
+```mermaid
+flowchart LR
+  you(["You"]) --> app["Deskito Flow<br/>on your phone or PC"]
+  app --> files[("Files on your device<br/>PDF · exports · backups")]
+  app -.-x|"no network permission"| net(("Internet"))
+```
+
+The Android app has no internet permission. Files are opened and saved where you choose.
+
+## Technical details
+
+| Item | Specification |
+| :--- | :--- |
+| **Formats** | Project XML (MSPDI) read/write, `.flow.json`, CSV, ICS, HTML |
+| **Dependencies** | FS, SS, FF, SF with lag/lead |
+| **Constraints** | ASAP, ALAP, MSO, MFO, SNET, SNLT, FNET, FNLT |
+| **Tracking** | Critical path, 11 baselines, earned value |
+
+## On Windows
+
+- The same planner on a larger screen: ideal for building the plan, then following it on the phone.
+- Portable build: unzip and run, no installer and no administrator rights.
+- Data folder: `%LOCALAPPDATA%\…\Data\projects (the app's own data folder in your user profile)`. Back it up to keep your work; it is not removed when you update or uninstall.
 
 ## Guides
 
@@ -74,18 +119,66 @@ Plan clearly, keep your files open, and keep everything on your device with Desk
 - [How to switch one local project between Gantt, Kanban board, Calendar and Today view](docs/guides/en/switch-one-local-project-between-gantt-kanban-board.md)
 - [How to track project hours, budget and baseline comparison cleanly without complex sheets](docs/guides/en/track-project-hours-budget-baseline-comparison-cleanly-without.md)
 
-All guides and languages: [docs/guides](docs/guides/README.md) · [FAQ](docs/faq.md)
+More languages: [docs/guides](docs/guides/README.md)
 
-**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+## Frequently asked questions
 
-## Privacy
+<details><summary><b>Can I open a project XML file on my phone?</b></summary>
 
-- Works offline. No account, no ads, no tracking, no analytics.
-- Your files stay on your device, or travel only over your own local network when you send them.
-- Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · Terms: [www.deskito.app/en/terms](https://www.deskito.app/en/terms)
+Yes. Deskito Flow reads and writes project XML (MSPDI) files and keeps fields it does not show, so the file stays compatible with desktop planning tools.
 
-## About
+</details>
 
-Deskito Flow is part of [Deskito](https://www.deskito.app/en), a family of offline-first apps for Android and Windows. Source code is not public; this repository hosts the Windows releases, documentation and changelog.
+<details><summary><b>Does it calculate the critical path?</b></summary>
 
-Questions: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com) · Website: [www.deskito.app/en/flow](https://www.deskito.app/en/flow)
+Yes. Turn on scheduling and the Gantt highlights critical tasks, with FS, SS, FF and SF dependencies, lag and lead.
+
+</details>
+
+<details><summary><b>Is it too complex for a small project?</b></summary>
+
+No. Start with the Essential preset; advanced features stay hidden until you switch them on.
+
+</details>
+
+<details><summary><b>Can I track progress against a baseline?</b></summary>
+
+Yes, with up to 11 baselines and earned value metrics.
+
+</details>
+
+<details><summary><b>Can I manage resources and costs?</b></summary>
+
+Yes. Assign people, detect overloads, level resources and track hours and costs.
+
+</details>
+
+All 16 answers: [docs/faq.md](docs/faq.md)
+
+**This page in other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+
+## License and support
+
+- Free for personal and educational use. Business use: see the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
+- Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · details for this app: [privacy and permissions](docs/privacy-and-permissions.md).
+- Questions and feedback: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com).
+- Source code is not public. This repository hosts the Windows releases, documentation and changelog.
+
+## More Deskito apps
+
+| App | What it does |
+| :--- | :--- |
+| [Deskito Factory](https://github.com/deskitoapp/factory) | Read machine and PLC tags from your phone — no heavy vendor suites. |
+| [Deskito Notes](https://github.com/deskitoapp/notes) | Do the inspection and hand over the PDF report before leaving. |
+| [Deskito Print](https://github.com/deskitoapp/print) | Print labels, barcodes and packing forms right from the warehouse. |
+| [Deskito Diff](https://github.com/deskitoapp/diff) | Return to the exact spot and see what changed between two photos. |
+| [Deskito Space](https://github.com/deskitoapp/space) | Walk through a room and get a 2D floor plan and a 360° tour in one file. |
+| [Deskito Measure](https://github.com/deskitoapp/measure) | Count and measure parts in seconds from a single photo. |
+| [Deskito Send](https://github.com/deskitoapp/send) | Move files and notes between phone and PC — no cables, no cloud. |
+| [Deskito Pulse](https://github.com/deskitoapp/pulse) | Hear if a machine is unhealthy with your phone — before it breaks. |
+| [Deskito Meeting](https://github.com/deskitoapp/meeting) | Real-time meeting minutes, offline and without recording. Nothing leaves the device. |
+| [Deskito MQTT](https://github.com/deskitoapp/mqtt) | Local MQTT broker, live topic inspector, bridge and IoT dashboards offline. |
+| [Deskito Expenses](https://github.com/deskitoapp/expenses) | Offline expense reports: receipts, mileage and trips ready in PDF and XLSX. |
+| [Deskito Net](https://github.com/deskitoapp/net) | Your network explained on a live map: devices, open ports and checks offline. |
+
+<p align="center"><sub>Deskito Flow is part of <a href="https://www.deskito.app/en">Deskito</a>: simple apps for field and office work that run on your device, with no account and no cloud.</sub></p>
